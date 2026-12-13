@@ -110,3 +110,6 @@ nav:
   - About:
     - This Site's Mission: mission.md
     - Regarding AI in AP-CSA: regarding-ai.md
+
+extra_css:
+  - stylesheets/extra.css
