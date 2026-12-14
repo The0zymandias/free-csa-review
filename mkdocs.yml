@@ -97,19 +97,14 @@ markdown_extensions:
       custom_checkbox: true
   - pymdownx.tilde
 
-extra_css:
-  - stylesheets/extra.css
-
 nav:
   - Home: index.md
-  - Files:
-    - Review Material: review-material.md
+  - Exam Information: exam-info.md
+  - This Site's Mission: mission.md
+  - Sources & Citations: sources.md
   - Videos:
     - Multiple Choice: multiple-choice-videos.md
-    - Free Response: free-respose-videos.md
-  - About:
-    - This Site's Mission: mission.md
-    - Regarding AI in AP-CSA: regarding-ai.md
+    - Free Response: free-response-videos.md
 
 extra_css:
-  - stylesheets/extra.css
+  - assets/extra.css
