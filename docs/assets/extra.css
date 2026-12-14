@@ -68,7 +68,8 @@
 
 /* Sidebar Navigation Styling */
 .md-sidebar {
-    width: 13rem;
+    /* Sidebar was originally 13rem but that caused it to show on lower-width views so I did a patchwork */
+    width: 12rem;
 }
 
 .md-sidebar--primary {
